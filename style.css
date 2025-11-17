@@ -1,0 +1,183 @@
+body {
+    background-color: #0D0D0D; 
+    color: #F0F0F0;
+    font-family: 'Georgia', serif; 
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    border: 3px solid #1A1A1A; 
+}
+
+header h1 {
+    text-align: center;
+    font-size: 3em;
+    padding-top: 20px;
+    text-shadow: 2px 2px 4px #8B0000; 
+}
+
+header h2 {
+    text-align: center;
+    font-size: 1.5em;
+    color: #A9A9A9;
+    font-style: italic;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+header p {
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 0 15px; 
+    text-align: justify;
+}
+
+section {
+    max-width: 900px; 
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #333333; 
+    background-color: #1A1A1A; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+section p {
+    padding: 0 15px;
+}
+nav {
+    margin: 30px auto;
+    max-width: 1000px; 
+    text-align: center; 
+    border-top: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+}
+
+nav li {
+    margin: 5px 15px;
+    display: inline-block;
+}
+
+nav a {
+    text-decoration: none;
+    color: #A9A9A9; 
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: transform 0.3s ease-in-out, color 0.3s;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+nav a:hover {
+    color: #FF4500; 
+    transform: scale(1.1); 
+    text-shadow: 0 0 5px #FF4500;
+}
+
+div {
+    text-align: center;
+    margin: 20px 0;
+}
+
+section h2, section h3 {
+    text-align: center;
+    color: #F0F0F0;
+    margin-top: 30px;
+    padding-bottom: 5px;
+    text-shadow: 1px 1px 2px #8B0000; 
+}
+
+
+#El_caso h2 {
+    color: #FF4500;
+    text-shadow: 0 0 10px #FF4500;
+}
+#El_caso h3 {
+    font-style: italic;
+    color: #A9A9A9;
+    text-shadow: none;
+}
+
+img {
+    max-width: 100%; /* la imagen nunca excede el ancho del contenedor */
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+.imagen-misterio {
+    max-width: 300px; 
+    border-radius: 10px; 
+    border: 2px solid #555555;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+    filter: brightness(0.9) contrast(1.1); 
+}
+.imagen-documento {
+    max-width: 400px;
+    border-radius: 3px;
+    border: 1px dashed #A9A9A9; 
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* --- MEDIA QUERY (MÓVIL) --- */
+
+/* Esto se aplica a pantallas de 600px o menos */
+@media (max-width: 600px) {
+    
+    header h1 {
+        font-size: 2em; /* hace que el tamaño sea flexible dependiendo del dispositivo */
+    }
+
+    
+    nav ul {
+        flex-direction: column; /* Hacemos que los enlaces se apilen verticalmente */
+    }
+
+    nav li {
+        margin: 5px 0;
+    }
+
+    nav a {
+        display: block; /* Ocupa todo el ancho disponible para facilitar el toque */
+        padding: 5px 0;
+        font-size: 1em; 
+    }
+
+    section {
+        margin: 20px 10px; 
+        padding: 15px;
+    }
+
+    /* Configuracion de las imagenes para que se vean en el celular */
+    .imagen-misterio, .imagen-documento {
+        max-width: 90%; 
+        margin: 10px auto;
+    }
+}
+
+/*PIE DE PAGINA*/
+
+section:last-of-type h1, section:last-of-type h2 {
+    font-size: 1.8em;
+    color: #8B0000; 
+    text-shadow: 0 0 5px #FF4500;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8em;
+    color: #333333;
+    border-top: 1px solid #1A1A1A;
+}
+
+footer span {
+    font-weight: bold;
+    color: #555555;
+}
